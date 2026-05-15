@@ -1,0 +1,7 @@
+path: ./dataset
+train: train/images
+val: val/images
+test: test/images
+
+nc: 2
+names: ['Dirt', 'Damage']   # Damage 类就是你重点要检测的裂纹/损伤
